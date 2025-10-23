@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global tweaks */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.header-gradient {
+  background: linear-gradient(90deg, rgba(255,212,0,1) 0%, rgba(0,112,243,1) 100%);
+}
+.card-shadow {
+  box-shadow: 0 6px 18px rgba(2,6,23,0.08);
+}
